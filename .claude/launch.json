@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tco-calculator",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "cd '/Users/saransh/Documents/Claude/Projects/MUI Interview Prep/tco-calculator' && exec node_modules/.bin/vite --port 5173"],
+      "port": 5173
+    }
+  ]
+}

@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Claude Code personal memory (project config is fine to commit)
+.claude/memory/
